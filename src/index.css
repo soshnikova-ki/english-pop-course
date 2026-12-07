@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+  color: #251d2e;
+  background: #f8f5ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #251d2e;
+  --paper: #f8f5ef;
+  --white: #fffefd;
+  --pink: #ff5c9a;
+  --cyan: #62d8e8;
+  --lime: #c6ec67;
+  --yellow: #ffd54a;
+  --violet: #9a7bff;
+  --muted: #6f6676;
+  --line: #dcd4dc;
+  --display: 'Arial Black', 'Trebuchet MS', sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--paper); }
+button, input, select, textarea { font: inherit; }
+button { color: inherit; }
+button:not(:disabled), a, select { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, select:focus-visible, audio:focus-visible { outline: 3px solid #167b9b; outline-offset: 3px; }
+::selection { background: var(--yellow); color: var(--ink); }
+#root { min-height: 100vh; }
